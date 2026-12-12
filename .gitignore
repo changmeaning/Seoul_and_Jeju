@@ -8,3 +8,5 @@ __pycache__/
 .streamlit/secrets.toml
 datas/rent_api_collector/
 datas/srtm_terrain_tiles/
+
+*.zip

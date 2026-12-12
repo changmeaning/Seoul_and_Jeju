@@ -1,8 +1,3 @@
-"""Download monthly KOSIS population and build separate Seoul/Jeju dot-map assets.
-
-Run with QGIS Python (GDAL/OGR is used to sample points inside boundaries).
-The script reads KOSIS_API_KEY from the project .env and never prints it.
-"""
 import json
 import math
 import random

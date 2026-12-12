@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+data/chunks/
+data/progress.csv
+data/failed_requests.csv
+data/seoul_apartment_rent_201506_202610.csv

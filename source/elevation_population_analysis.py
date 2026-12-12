@@ -1,8 +1,3 @@
-"""Calculate mean SRTM elevation and population density by administrative area.
-
-Run with the QGIS Python interpreter because it provides GDAL/OGR:
-  python source/elevation_population_analysis.py
-"""
 import csv
 import json
 from pathlib import Path

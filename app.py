@@ -10,7 +10,6 @@ from datetime import datetime, timedelta, timezone
 from collections import Counter
 from pathlib import Path
 from urllib.parse import unquote, urlparse
-
 import matplotlib.pyplot as plt
 import numpy as np
 import plotly.express as px
@@ -31,7 +30,6 @@ OX_GAME_COMPONENT_DIR = APP_DIR / "components" / "ox_quiz"
 ox_game_component = components.declare_component(
     "seoul_jeju_ox_game", path=str(OX_GAME_COMPONENT_DIR)
 )
-
 
 def _load_project_env():
     env_path = APP_DIR / ".env"
@@ -1411,7 +1409,6 @@ def render_terrain():
                 else:
                     st.warning("서울 하천 공간자료가 없습니다. datas/seoul_rivers_2022.geojson을 확인하세요.")
             else:
-                # 제주도 공식 GIS의 하천(WMS) 레이어. 외부 서비스가 응답하지 않으면 지도에서 비활성화될 수 있습니다.
                 folium.raster_layers.WmsTileLayer(
                     url="https://ingis.jeju.go.kr/arcgis/services/JJGWIMS/JJGWIMS/MapServer/WMSServer",
                     layers="BML_RIVR_LS",
@@ -1500,6 +1497,7 @@ def render_population_distribution():
     st.caption(
         "출처: 행정안전부 「주민등록인구현황」, KOSIS 통계표 DT_1B040A3. "
     )
+    st.info("서울은 출산율 감소, 교외화에 따른 인구 유출 등으로 인해 인구가 지속적으로 줄어들고 있는 모습을 보였다. 제주도 또한 인구가 최근들어 감소하고 있다.")
 
     st.subheader("자치구·읍면동별 인구밀도 단계구분도")
     density_columns = st.columns(2, gap="medium")
@@ -1514,8 +1512,9 @@ def render_population_distribution():
         render_jeju_density_map()
         st.caption(
             "출처: 행정안전부 2024년 4~6월 주민등록인구."
-            "(4~6월 인구의 산술평균을 이용함.)" 
+            "(4, 5, 6월 인구의 산술평균을 이용함.)" 
         )
+    st.info("서울의 인구 분포에서는 도심에 인구가 적고 외곽 지역으로 인구가 분산된 도심 공동화 현상을 확인할 수 있었다. 반면 제주는 제주시와 서귀포시의 원도심 지역에 인구가 집중되어 있는 모습을 볼 수 있었다.")
     render_population_dotmap_animation()
 
 
