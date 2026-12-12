@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 90" role="img" aria-label="웃는 돌하르방">
+  <path d="M17 26 22 9q2-6 8-6h20q6 0 8 6l5 17" fill="#938273" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M12 23q28-10 56 0l-3 10q-25-7-50 0z" fill="#6e6259" stroke="#fff" stroke-width="3"/>
+  <path d="M20 31q0-7 8-7h24q8 0 8 7v42q0 10-10 10H30q-10 0-10-10z" fill="#a89887" stroke="#fff" stroke-width="3"/>
+  <path d="M25 43h10M45 43h10" stroke="#51463e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M39 41q-5 13 2 16l-4 2q4 4 8 0" fill="#75675d" stroke="#574c44" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M30 63q10 8 20 0" fill="none" stroke="#51443c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M27 72h26M15 49q7 2 12 8M65 49q-7 2-12 8" fill="none" stroke="#7c6e63" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="28" cy="52" r="1.4" fill="#d0c3b4"/><circle cx="53" cy="54" r="1.6" fill="#d0c3b4"/><circle cx="33" cy="78" r="1.2" fill="#d0c3b4"/>
+</svg>
